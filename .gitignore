@@ -1,0 +1,124 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# ═══════════════════════════════════════════
+# XBot .gitignore
+# ═══════════════════════════════════════════
+
+# ─── Secrets ───
+.env
+.env.local
+.env.production
+openclaw-main
+agent-trade-kit-master
+onchainos-skills-main
+okx-best-route-main
+collection
+api_docs
+# ─── API ───
+api_xlayer.md
+api_xlayer_dex.md
+# ─── Dependencies ───
+node_modules/
+dashboard/node_modules/
+onchainos-skills-main
+tests
+# Keep only the intended executable sidecar regressions despite the broad rule above.
+!services/nine-router-sidecar/tests/
+services/nine-router-sidecar/tests/*
+!services/nine-router-sidecar/tests/fixtures/
+services/nine-router-sidecar/tests/fixtures/*
+!services/nine-router-sidecar/tests/fixtures/provider-catalog.inventory.json
+!services/nine-router-sidecar/tests/unit/
+services/nine-router-sidecar/tests/unit/*
+!services/nine-router-sidecar/tests/integration/
+services/nine-router-sidecar/tests/integration/*
+!services/nine-router-sidecar/tests/unit/dashboard-guard.test.js
+!services/nine-router-sidecar/tests/unit/force-stream-config.test.js
+!services/nine-router-sidecar/tests/unit/provider-catalog-capabilities.test.js
+!services/nine-router-sidecar/tests/unit/provider-icon-parity.test.js
+!services/nine-router-sidecar/tests/unit/tenant-authoritative-models.test.js
+!services/nine-router-sidecar/tests/unit/antigravity-oauth-client.test.js
+!services/nine-router-sidecar/tests/unit/public-oauth-redirect.test.js
+!services/nine-router-sidecar/tests/unit/oauth-proxy-manager.test.js
+!services/nine-router-sidecar/tests/unit/tenant-safe-provider-actions.test.js
+!services/nine-router-sidecar/tests/unit/credential-vault.test.js
+!services/nine-router-sidecar/tests/unit/connections-repo-vault.test.js
+!services/nine-router-sidecar/tests/integration/tenant-sidecar-http.mjs
+# Keep the in-repo Hermes adapter contract tests despite the legacy broad rule above.
+!services/hermes-api/tests/
+!services/hermes-api/tests/test_contract.py
+
+# ─── Python caches ───
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# ─── Database & Runtime Data ───
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+data/audit-logs/
+
+# ─── Build Output & Separated Projects ───
+dashboard/dist/
+services/nine-router-sidecar/.next-catalog-parity/
+services/nine-router-sidecar/.next-catalog-repro/
+dashboard/.deploy-dist-*/
+dashboard/.deploy-dist-previous-*/
+dashboard/*.local
+/xKey/
+xbot-check/
+1/
+.hermes
+# Track all regression tests.
+/release-manifest.json
+
+# ─── Logs ───
+*.log
+logs/
+
+# ─── OS ───
+.DS_Store
+Thumbs.db
+
+# ─── IDE ───
+.vscode/
+.idea/
+
+# ─── Temp ───
+*.jar
+code.txt
+cleanup_history.js
+
+# ─── Private VPS Deployment ───
+DEPLOY VPS.md
+ecosystem.config.js
+ecosystem.config.cjs
+scripts/deploy.sh
+scripts/backup-sqlite.js
+
+# ─── Scripts ───
+*.cjs
+!services/nine-router-sidecar/tenant-context.cjs
+!dashboard/scripts/root-server-test-preload.cjs
+
+# Temporary script files
+fix*.js
+test_*.js
+update_*.js
+insert_*.js
+cleanup_*.js
+
+# ─── Gemini / AI working dirs ───
+.gemini/
+.cursor/
+
+# ─── Local AI/Cline project standards ───
+.clinerules
+docs/DESIGN_SYSTEM.md
+docs/FEATURE_CHECKLIST.md
+dashboard/xBot/src/utils/designTokens.js
+
+# ─── Temp & Coverage ───
+coverage/
+*.swp

@@ -1,0 +1,6 @@
+// 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+import MitmPageClient from "./MitmPageClient";
+
+export default function MitmPage() {
+  return <MitmPageClient />;
+}
